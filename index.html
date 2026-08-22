@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>AnesPreHospCalc</title>
+<meta name="theme-color" content="#0A0F1C">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AnesPreHospCalc">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180-apple.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="splash" role="dialog" aria-label="Créditos de la aplicación">
+  <div class="splash-content">
+    <svg class="splash-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,13 7,13 9,7 12,18 15,9 17,13 22,13"/></svg>
+    <p class="splash-text">Esta es una Aplicación creada en</p>
+    <p class="splash-org">BOSEM ILOPANGO</p>
+    <p class="splash-text">por</p>
+    <p class="splash-author">BRYAN COREAS</p>
+  </div>
+  <p class="splash-hint">Toca para continuar</p>
+</div>
+<div id="app">
+  <header class="app-header">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,13 7,13 9,7 12,18 15,9 17,13 22,13"/></svg>
+    <div>
+      <h1>AnesPreHospCalc</h1>
+      <p class="subtitle">Verifica los cálculos antes de usarlos clínicamente</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" id="tab-oxigeno"></section>
+    <section class="section" id="tab-pediatria"></section>
+    <section class="section" id="tab-pesoideal"></section>
+    <section class="section" id="tab-aminas"></section>
+    <section class="section" id="tab-sedantes"></section>
+    <section class="section" id="tab-biblioteca"></section>
+  </main>
+
+  <nav class="bottom-nav" id="bottomNav">
+    <button class="nav-item" data-tab="oxigeno">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="6" width="10" height="15" rx="3"/><path d="M10 6V4a2 2 0 0 1 2-2 2 2 0 0 1 2 2v2"/><path d="M9 3h6"/></svg>
+      <span>Oxígeno</span>
+    </button>
+    <button class="nav-item" data-tab="pediatria">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v18"/><path d="M5 6h3M5 10h4M5 14h3M5 18h4"/><path d="M19 21a3 3 0 0 0 3-3V8a3 3 0 0 0-6 0v10a3 3 0 0 0 3 3Z"/></svg>
+      <span>Pediatría</span>
+    </button>
+    <button class="nav-item" data-tab="pesoideal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M4 8h16"/><path d="M6 8l-3 7a3 3 0 0 0 6 0l-3-7Z"/><path d="M18 8l-3 7a3 3 0 0 0 6 0l-3-7Z"/><rect x="8" y="18" width="8" height="3" rx="1"/></svg>
+      <span>P. Ideal</span>
+    </button>
+    <button class="nav-item" data-tab="aminas">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3.5 4.5 7 8.3 7 12a7 7 0 0 1-14 0c0-3.7 3.5-7.5 7-12Z"/></svg>
+      <span>Aminas</span>
+    </button>
+    <button class="nav-item" data-tab="sedantes">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg>
+      <span>Sedantes</span>
+    </button>
+    <button class="nav-item" data-tab="biblioteca">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+      <span>Fármacos</span>
+    </button>
+  </nav>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
