@@ -37,7 +37,7 @@ export function initPediatria(){
     </div>
 
     <div class="card">
-      <h2 class="card-title">Longitud de tubo (TOT)</h2>
+      <h2 class="card-title">Profundidad del tubo (TOT)</h2>
       ${TOT_LONGITUD.map((t,i)=>`
         <div class="mini-calc">
           <div class="field">

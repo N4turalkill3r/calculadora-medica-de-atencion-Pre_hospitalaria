@@ -74,7 +74,7 @@ export function initOxigeno(){
       return;
     }
     const volumen = presion * cilindro.constante;
-    const durMin = (volumen + flujo) / flujo;
+    const durMin = volumen / flujo;
     setText('o2-duracion', fmtDur(durMin/60));
     setHTML('o2-volumen', fmt(volumen,0)+' <span class="unit">mL</span>');
   }
