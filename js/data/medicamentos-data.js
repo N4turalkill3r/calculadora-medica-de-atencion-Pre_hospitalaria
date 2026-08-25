@@ -166,7 +166,7 @@ export const MEDICAMENTOS = [
       {
         "nombre": "Diazepam",
         "presentacion": "10 mg/2ml",
-        "dosis_ataque": "Gel rectal: 0.5 mg/kg niños de 2-5 años.\n0.3 mg/kg niños de 6-11 años.\n0.2 mg/kg >12 años\n2.5 mg 6m-2años.\nSedacion Qx: IV 5-10 mg cd 5-15 min. Max 30 mg.",
+        "dosis_ataque": "SEM132: 10 mg IV (o IM si no hay acceso en 3 min), \n repetir cada 10-15 minutos (máximo 3 dosis / 30 mg).\nSi persiste, pasar a fenitoína.\nGel rectal: 0.5 mg/kg niños de 2-5 años.\n0.3 mg/kg niños de 6-11 años.\n0.2 mg/kg >12 años\n2.5 mg 6m-2años.\nSedacion Qx: IV 5-10 mg cd 5-15 min. Max 30 mg.",
         "preparacion": "",
         "infusion": "\"Anestesiologia\" 0.1-0.2 mg/kg",
         "consideraciones": "Tto de la anziedad, abstinenia alcoholicas, espasmo muscular, comvulciones y sedacion.\nAccion moderadamente prolongada.",
@@ -379,15 +379,15 @@ export const MEDICAMENTOS = [
       {
         "nombre": "Fenitoina",
         "presentacion": "250 mg/5ml",
-        "dosis_ataque": "I.V 20 mg/kg con velocidad max. 50 mg/ml/min o 1 mg/kg/min.",
+        "dosis_ataque": "SEM132: 15-20 mg/kg (Impregnación) \ncontinuar con preparacion en bomba.\nI.V 20 mg/kg con velocidad max. 50 mg/ml/min o 1 mg/kg/min.",
         "preparacion": "",
-        "infusion": "Reforzar: 5-10 mg/kg 10 min. Despues de la dosis de la dosis de carga",
+        "infusion": "SEM132: 1 g (4 ampollas) en 250 ml de SSN 0.9%, pasar en 20 minutos (indicado si persiste la crisis tras 3 dosis de diazepam).\nReforzar: 5-10 mg/kg 10 min. Despues de la dosis de la dosis de carga",
         "consideraciones": "Anticonvulsivante para tratamiento despues de las benzodiazepinas, Tto de intoxicaciones por digoxina.\nPuede causar arritmias cardiacas FV y anomalias de conduccion AV.\nSolo es compatible con SSN de lo contrario se precipita.y si se extravasa se puede producir el sindrome de guante morado. No Adm I.M o en venas de calibre delgado.",
         "mecanismo": ""
       },
       {
         "nombre": "Fosfenitoina",
-        "presentacion": "",
+        "presentacion": "750 mg PE / 10 mL (equivalente a 50 mg PE por cada mL)",
         "dosis_ataque": "20 mg/kg a Velocidad de 150 mg/min.\n2da dosis Adm 5mg/kg 10 min despues de la carga inicial.",
         "preparacion": "",
         "infusion": "",
