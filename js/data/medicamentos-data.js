@@ -614,7 +614,7 @@ export const MEDICAMENTOS = [
       },
       {
         "nombre": "Salbutamol",
-        "presentacion": "Solución para nebulizar (Gotas): 5 mg/ml (frasco de 10 ml o 20 ml)  \nMDI (Inhalador en aerosol): 100 mcg/dosis (200 dosis)",
+        "presentacion": "Solución para nebulizar (Gotas): 5 mg/ml (frasco de 10 ml o 20 ml) \nMDI (Inhalador en aerosol): 100 mcg/dosis (200 dosis)",
         "dosis_ataque": "Nebulización (Adultos): 2.5 a 5 mg (0.5 a 1 ml de la solución al 0.5%) diluidos en solución salina hasta completar 3-4 ml, c/20 min por 3 ocasiones si es necesario.\nNebulización (Pediátrica): 0.15 mg/kg/dosis (mínimo 0.5 mg, máximo 2.5 mg) diluidos en solución salina.\nMDI (Crisis aguda): 4 a 8 puffs (con cámara espaciadora), repitiendo cada 20 minutos según respuesta clínica.\nSEM132: Síntomas leves: de 4 a 6 inhalaciones (con intervalo de un minuto entre cada inhalación) cada 20 minutos, hasta un máximo de 3 ciclos en una hora. \nSíntomas moderados y graves: de 6 a 10 inhalaciones (con intervalo de un minuto entre cada inhalación) cada 20 minutos, hasta un máximo de 3 ciclos en una hora.",
         "preparacion": "Inhalador en aerosol (MDI) acoplado a espaciador de volumen. \nGotas para nebulizar: Se diluyen en solución salina isotónica (Cloruro de Sodio al 0.9%) hasta completar un volumen total de 3 a 4 ml para asegurar una adecuada nebulización en equipo estándar.\nMDI: No requiere preparación previa, agitar enérgicamente antes de cada uso y acoplar obligatoriamente a cámara espaciadora.",
         "infusion": "",
